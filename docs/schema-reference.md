@@ -17,6 +17,27 @@ The validator requires `tweet_id`, `tweet_url`, `author_handle`, and
 export entries are arrays of objects; the validator checks their `file` paths
 against the item directory and preserves additional metadata fields.
 
+### Minimum valid example
+
+This self-contained example includes every required and recommended top-level
+field. Empty arrays are valid when the captured item has no media, exports, or
+replies.
+
+```json
+{
+  "tweet_id": "1234567890123456789",
+  "tweet_url": "https://x.com/example/status/1234567890123456789",
+  "author_handle": "example",
+  "datetime_utc": "2026-01-01T00:00:00Z",
+  "text": "Example post text.",
+  "media": [],
+  "exports": [],
+  "datetime_local": "2026-01-01T00:00:00Z",
+  "components": [],
+  "replies": []
+}
+```
+
 | Field | Type | Required | Description |
 |---|---|---:|---|
 | `tweet_id` | string | Yes | Stable source-item identifier. |
