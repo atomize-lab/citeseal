@@ -235,6 +235,7 @@ The archive data itself is usually stored outside the repo or under a local `acc
 | [`docs/agent-integration.md`](docs/agent-integration.md) | How AI agents consume the archive as a context layer |
 | [`docs/agent-bundle-spec.md`](docs/agent-bundle-spec.md) | Agent bundle v1.0 specification |
 | [`docs/provenance.md`](docs/provenance.md) | Manifest layer: provenance, integrity, and transform tracing |
+| [`docs/schema-reference.md`](docs/schema-reference.md) | Consolidated `tweet.json`, agent-bundle, and manifest field reference |
 | [`docs/cookbook-claude.md`](docs/cookbook-claude.md) | How Claude reads the archive for summarization/citation |
 | [`docs/cookbook-hermes.md`](docs/cookbook-hermes.md) | How Hermes builds trend reports from the archive |
 | [`docs/use-cases.md`](docs/use-cases.md) | Real-world scenarios and workflows |
